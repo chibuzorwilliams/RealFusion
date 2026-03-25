@@ -2,10 +2,6 @@
 
 A hybrid deep learning approach combining ResNet-18 and CLIP for detecting AI-manipulated images.
 
-![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-
 ---
 
 ## Project Overview
@@ -158,8 +154,8 @@ with torch.no_grad():
 
 We conducted comprehensive checks for data leakage:
 
-| Test | Result | Status |
-|------|--------|--------|
+| Test | Result |
+|------|--------|
 | Duplicate images | 0 overlaps |
 | Base image ID overlap | 0 overlaps |
 | Label distribution | 49.6% fake (both) |
